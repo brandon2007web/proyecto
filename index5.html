@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificación</title>
+  <style>
+    body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-image: url('fondo.jpg');
+  background-size: cover;      /* Hace que la imagen cubra todo */
+  background-repeat: no-repeat; /* Evita que se repita */
+  background-position: center; /* Centra la imagen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #333;
+}
+
+    .container {
+      background: #fff;
+      width: 350px;
+      padding: 30px 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      margin: 10px 0;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .code-inputs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .code-inputs input {
+      width: 40px;
+      height: 50px;
+      text-align: center;
+      font-size: 22px;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      transition: border 0.2s;
+    }
+
+    .code-inputs input:focus {
+      border: 2px solid #0b5ea8;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 12px 0;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .btn.cancelar {
+      background: #f2f2f2;
+      color: #333;
+    }
+
+    .btn.cancelar:hover {
+      background: #ddd;
+    }
+
+    .btn.enviar {
+      background: #0b5ea8;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .btn.enviar:hover {
+      background: #084c87;
+    }
+    .logo {
+  display: block;
+  margin: 0 auto 1.5rem auto;
+  height: 100px;
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+     <img src="Captura de pantalla 2025-07-12 212358.png" alt="Logo" class="logo" />
+    <h2>¡Un paso más!</h2>
+    <p>Escribe el codigo de confirmacion</p>
+    
+    <div class="code-inputs">
+      <input type="text" maxlength="1">
+      <input type="text" maxlength="1">
+      <input type="text" maxlength="1">
+      <input type="text" maxlength="1">
+      <input type="text" maxlength="1">
+      <input type="text" maxlength="1">
+    </div>
+
+    <div class="buttons">
+      <button class="btn cancelar">CANCELAR</button>
+      <a href="index6.html" class="btn enviar">ENVIAR</a>
+
+    </div>
+  </div>
+</body>
+<script src="script2.js"></script>
+</html>
+</html>

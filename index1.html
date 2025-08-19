@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <form class="login-form" action="/procesar_login" method="POST">
+    <img src="Captura de pantalla 2025-07-12 212358.png" alt="Logo" class="logo" />
+
+    <label>
+      <input type="text" name="usuario" placeholder="Documento 👤" required />
+    </label>
+    <label>
+      <input type="text" name="nombre" placeholder="Nombre 👤" required />
+    </label>
+    <label>
+      <input type="text" name="apellido" placeholder="Apellido 👤" required />
+    </label>
+    <label>
+      <input type="email" name="correo" placeholder="Ingrese su correo ✉️" required />
+    </label>
+
+    <div class="input-group">
+
+      <select id="rolSelect" name="rol" required>
+        <option value="" disabled selected hidden>Elige tu Rol</option>
+        <option value="administrador">Administrador</option>
+        <option value="docente">Docente</option>
+        <option value="auxiliar">Auxiliar</option>
+      </select>
+    </div>
+
+    <div class="input-group" id="codigo-verificacion-group" style="display:none;">
+      <label>
+      <input type="text" id="codigoVerificacion" name="codigoVerificacion" placeholder="ingrese codigo" />
+    </div>
+
+    <label>
+      <input type="password" name="contraseña" placeholder="Contraseña 🔒" required />
+    </label>
+
+    <button type="submit">Logearse</button>
+  </form>
+
+  <!-- Archivo JS separado -->
+  <script src="registro.js"></script>
+</body>
+</html>
